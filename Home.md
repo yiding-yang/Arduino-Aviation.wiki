@@ -1,6 +1,6 @@
 Welcome to the Arduino-Aviation wiki!
 
-# Background
+## Background
 A project that originated from [reddit](https://www.reddit.com/r/arduino/comments/18ieuc7/artificial_horizon_with_working_altimeter/)
 1. To design and build an ultralight aircraft.
 ## Objectives
