@@ -1,4 +1,3 @@
-# Roadmap
 1. Problem definition <- We are here
    - Revise original problem statement
    - Clarify objectives
