@@ -1,7 +1,4 @@
-# Arduino-Aviation
-Documentation for Arduino Aviation
-
-## Roadmap
+# Roadmap
 1. Problem definition <- We are here
    - Revise original problem statement
    - Clarify objectives
